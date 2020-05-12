@@ -1,0 +1,27 @@
+User statistics, generated on 2020-05-11 11:00:30.341596
+------
+User: ltran1612        commits:41       pullrequests:0        othermerges:0       
+   filetype:.md        added:511        removed:251
+------
+User: Thomas Sanchez   commits:21       pullrequests:0        othermerges:0       
+   filetype:.md        added:149        removed:74
+------
+User: santiflo27       commits:31       pullrequests:0        othermerges:0       
+   filetype:.md        added:180        removed:55
+------
+User: Jonathan Cook    commits:4        pullrequests:0        othermerges:3       
+   filetype:.txt       added:21         removed:0
+------
+User: bundasma         commits:57       pullrequests:0        othermerges:0       
+   filetype:.md        added:211        removed:186
+------
+User: Long Tran        commits:10       pullrequests:0        othermerges:0       
+   filetype:.md        added:121        removed:76
+   binfile:.jpg        number:1
+------
+User: ltran            commits:11       pullrequests:0        othermerges:3       
+   filetype:.md        added:88         removed:44
+------
+User: Angel C          commits:34       pullrequests:0        othermerges:0       
+   filetype:.md        added:843        removed:599
+------
